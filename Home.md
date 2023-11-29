@@ -5,6 +5,3 @@ Inhoudsopgave:
 * [Integreren](https://github.com/zoepje/look-and-feel-corporate-identity/wiki/4.-Integreren)
 * [Testen](https://github.com/zoepje/look-and-feel-corporate-identity/wiki/5.-Testen)
 * [Review opdrachtgever](https://github.com/zoepje/look-and-feel-corporate-identity/wiki/6.-Review-opdrachtgever)
-
-
-😂
